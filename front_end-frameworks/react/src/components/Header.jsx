@@ -7,7 +7,7 @@ export default function Header() {
                         <span className="size-7 flex items-center justify-center rounded-lg bg-violet-500 shadow-lg shadow-violet-500/40">
                             <BrainCircuit className="size-4 text-white"/>
                         </span>
-                        <span>Agentic AI</span>
+                        <span className="text-slate-50">Agentic AI</span>
                     </a>
                     <div className="flex items-center gap-8">
                         <nav className="hidden md:flex items-center gap-8">
@@ -16,7 +16,7 @@ export default function Header() {
                             <a href="#insights-section" className="text-sm text-slate-300 hover:text-white">Insights</a>
                             <a href="#contact-section" className="text-sm text-slate-300 hover:text-white">Contact</a>
                         </nav>
-                    <a href="https://www.holbertonschool.fr/rejoindre-lhippocamp" target="_blank" rel="noopener noreferrer" className="px-4 py-2 font-semibold rounded-md bg-violet-500 hover:bg-violet-600 shadow-lg shadow-violet-500/40">Enroll Now</a>
+                    <a href="https://www.holbertonschool.fr/rejoindre-lhippocamp" target="_blank" rel="noopener noreferrer" className="px-4 py-2 font-semibold rounded-md bg-violet-500 hover:bg-violet-600 shadow-lg shadow-violet-500/40 text-slate-50">Enroll Now</a>
                     </div>
                 </div>
     </header>;
