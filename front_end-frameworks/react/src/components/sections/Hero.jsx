@@ -5,7 +5,7 @@ export default function Hero () {
         <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-b from-transparent to-black"></div>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,transparent_0%,rgba(2,6,23,0.45)_75%)]"></div>
         <div className="relative max-w-6xl mx-auto px-6 flex flex-col items-center gap-8 text-center">
-            <p className="px-4 py-2 text-xs text-violet-300 rounded-full border border-violet-500/20 bg-violet-500/10 flex items-center gap-2"><span className="text-8px">✦</span>The future of coding<span className="text-8px">✦</span></p>
+            <p className="px-4 py-2 text-xs text-violet-300 rounded-full border border-violet-500/20 bg-violet-500/10 flex items-center gap-2"><span className="text-[8px]">✦</span>The future of coding<span className="text-[8px]">✦</span></p>
             <h1 className="text-5xl md:text-7xl font-black tracking-tight leading-none">Build smarter workflows<span className="block text-violet-300">with Agentic AI</span></h1>
             <p className="max-w-2xl text-sm md:text-base text-slate-300">Create autonomous AI agents that think, plan, and execute complex tasks. Transform your business with intelligent automation.</p>
             <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
@@ -18,36 +18,20 @@ export default function Hero () {
             </div>
             <div className="w-full max-w-4xl mt-8 grid grid-cols-2 md:grid-cols-4 gap-8">
                 <div className="p-6 rounded-xl border border-slate-800 bg-slate-950 shadow-xl shadow-slate-950/40">
-                    <strong className="block text-4xl font-black text-violet-300">
-                        10K+
-                        <span className="block mt-1 text-xs text-slate-500">
-                            Active agents
-                        </span>
-                    </strong>
+                    <strong className="block text-4xl font-black text-violet-300">10K+</strong>
+                    <span className="block mt-1 text-xs text-slate-500">Active agents</span>
                 </div>
                 <div className="p-6 rounded-xl border border-slate-800 bg-slate-950 shadow-xl shadow-slate-950/40">
-                    <strong className="block text-4xl font-black text-violet-300">
-                        99.9%
-                        <span className="block mt-1 text-xs text-slate-500">
-                            Uptime
-                        </span>
-                    </strong>
+                    <strong className="block text-4xl font-black text-violet-300">99.9%</strong>
+                    <span className="block mt-1 text-xs text-slate-500">Uptime</span>
                 </div>
                 <div className="p-6 rounded-xl border border-slate-800 bg-slate-950 shadow-xl shadow-slate-950/40">
-                    <strong className="block text-4xl font-black text-violet-300">
-                        50M+
-                        <span className="block mt-1 text-xs text-slate-500">
-                            Tasks automated
-                        </span>
-                    </strong>
+                    <strong className="block text-4xl font-black text-violet-300">50M+</strong>
+                    <span className="block mt-1 text-xs text-slate-500">Tasks automated</span>
                 </div>
                 <div className="p-6 rounded-xl border border-slate-800 bg-slate-950 shadow-xl shadow-slate-950/40">
-                    <strong className="block text-4xl font-black text-violet-300">
-                        24/7
-                        <span className="block mt-1 text-xs text-slate-500">
-                            Support
-                        </span>
-                    </strong>
+                    <strong className="block text-4xl font-black text-violet-300">24/7</strong>
+                    <span className="block mt-1 text-xs text-slate-500">Support</span>
                 </div>
             </div>
         </div>
