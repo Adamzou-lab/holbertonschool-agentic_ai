@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { getInsights } from "../../services/insightsService";
-import InsightCard from "../InsightCard";
+import InsightCard from "../cards/InsightCard";
 
 export default function Insights () {
         const [insights, setInsights] = useState([]);

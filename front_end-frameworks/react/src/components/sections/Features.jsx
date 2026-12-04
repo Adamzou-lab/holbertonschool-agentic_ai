@@ -1,4 +1,4 @@
-import FeatureCard from "../FeatureCard";
+import FeatureCard from "../cards/FeatureCard";
 import features from "../../data/features";
 
 export default function Features () {
