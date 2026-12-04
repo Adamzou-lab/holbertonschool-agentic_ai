@@ -1,4 +1,7 @@
 import { useState } from "react";
+import SectionBadge from "../ui/SectionBadge";
+import SectionTitle from "../ui/SectionTitle";
+import Button from "../ui/Button";
 import { FolderCode, Users, Sparkles, User, AtSign, Mail } from "lucide-react";
 
 const initialFormData = { name: "", email: "", message: "" };
@@ -80,15 +83,11 @@ export default function Contact () {
         <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-b from-transparent to-black"></div>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,transparent_0%,rgba(2,6,23,0.45)_75%)]"></div>
         <div className="relative w-full max-w-6xl mx-auto px-6 flex flex-col items-center gap-8 text-center">
-            <p className="px-4 py-2 text-xs text-violet-300 rounded-full border border-violet-500/20 bg-violet-500/10 flex items-center gap-2"><span className="text-[8px]">✦</span>Start your AI journey<span className="text-[8px]">✦</span></p>
-            <h2 className="max-w-4xl text-5xl md:text-7xl font-black tracking-tight leading-none">Ready to Explore<span className="block text-violet-300">Agentic AI?</span></h2>
+            <SectionBadge>Start your AI journey</SectionBadge>
+            <SectionTitle highlight="Agentic AI?" size="large">Ready to Explore</SectionTitle>
             <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
-                <a href="https://www.holbertonschool.fr/rejoindre-lhippocamp" target="_blank" rel="noopener noreferrer" className="px-4 py-2 font-semibold rounded-md transition bg-violet-500 hover:bg-violet-600 shadow-lg shadow-violet-500/30">
-                    Enroll at Holberton School →
-                </a>
-                <a href="https://www.holbertonschool.fr/admission" target="_blank" rel="noopener noreferrer" className="px-4 py-2 font-semibold rounded-md transition border border-slate-800 bg-slate-950 hover:bg-slate-900 shadow-lg shadow-slate-950/40">
-                    Need more information?
-                </a>
+                <Button href="https://www.holbertonschool.fr/rejoindre-lhippocamp">Enroll at Holberton School →</Button>
+                <Button href="https://www.holbertonschool.fr/admission" variant="secondary">Need more information?</Button>
             </div>
             <div className="flex flex-wrap justify-center items-center gap-8 text-sm text-slate-500">
                 <span className="flex items-center gap-2"><FolderCode className="size-4 text-violet-500" />Project-based learning</span>

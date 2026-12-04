@@ -1,10 +1,12 @@
 import steps from "../../data/steps";
+import SectionBadge from "../ui/SectionBadge";
+import SectionTitle from "../ui/SectionTitle";
 
 export default function About () {
     return <section id="about-section" className="relative py-24 overflow-hidden bg-black">
         <div className="relative max-w-6xl mx-auto px-6 flex flex-col items-center gap-8 text-center">
-            <p className="px-4 py-2 text-xs text-violet-300 rounded-full border border-violet-500/20 bg-violet-500/10 flex items-center gap-2"><span className="text-[8px]">✦</span>What is Agentic AI?<span className="text-[8px]">✦</span></p>
-            <h2 className="max-w-4xl text-4xl md:text-5xl font-black tracking-tight leading-none">AI that does more than answer<span className="block text-violet-300">It acts with purpose</span></h2>
+            <SectionBadge>What is Agentic AI?</SectionBadge>
+            <SectionTitle highlight="It acts with purpose">AI that does more than answer</SectionTitle>
             <p className="max-w-2xl text-sm md:text-base text-slate-300 text-start">
                 Agentic AI refers to artificial intelligence systems designed to pursue goals, make decisions, use tools, and adapt their actions across multiple steps. Instead of only responding to a single prompt, an AI agent can break down a task, plan a strategy, execute actions, evaluate results, and continue until the objective is reached.
             </p>
